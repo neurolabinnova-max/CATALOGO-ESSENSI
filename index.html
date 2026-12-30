@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo Essensi | Alta Perfumería, Cosmética de Lujo &amp; Marcas Internacionales</title>
+  <meta name="description" content="Catálogo profesional Essensi de Alta Perfumería, Tratamiento Facial y Maquillaje de Lujo con fichas técnicas, pirámides olfativas y precios referenciales de mercado en USD.">
+
+  <!-- Tipografía Editorial Moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Franja Superior Informativa -->
+  <div class="top-strip">
+    <strong>Catálogo Oficial Essensi</strong> · Alta Perfumería, Tratamiento Celular &amp; Maquillaje Profesional · Precios Referenciales Internacionales (USD)
+  </div>
+
+  <!-- Navegación Principal Fija -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" id="brand-home-link" aria-label="Ir al inicio de Catálogo Essensi">
+        <div class="brand-logo-wrap">
+          <img src="img/logo_essensi.png" alt="ESSENSI" class="brand-logo-img">
+        </div>
+      </a>
+
+      <!-- Áreas Principales -->
+      <nav class="area-nav" aria-label="Áreas del catálogo">
+        <button class="area-tab active" data-area="inicio">Inicio</button>
+        <button class="area-tab" data-area="perfumeria">Perfumería</button>
+        <button class="area-tab" data-area="cosmeticos">Cosméticos</button>
+        <button class="area-tab" data-area="marcas">Marcas</button>
+        <button class="area-tab" data-area="precios">Lista de Precios</button>
+      </nav>
+
+      <!-- Buscador + Mi Selección -->
+      <div class="header-actions">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="M20 20l-3.5-3.5"></path>
+          </svg>
+          <input type="text" id="global-search" class="search-input" placeholder="Buscar producto, nota, marca..." autocomplete="off">
+          <button type="button" id="search-clear" class="search-clear" aria-label="Limpiar búsqueda">×</button>
+        </div>
+
+        <button type="button" id="open-bag-btn" class="bag-btn" aria-label="Abrir mi selección de compra">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7z"></path>
+            <path d="M9 7V5a3 3 0 0 1 6 0v2"></path>
+          </svg>
+          <span class="bag-label">Mi Selección</span>
+          <span class="bag-count" id="bag-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ======================================================
+         VISTA INICIO: HERO + PORTALES DE ÁREAS + DESTACADOS
+         ====================================================== -->
+    <section id="view-inicio">
+      <div class="container hero-section">
+        <div class="hero-card">
+          <div>
+            <span class="hero-eyebrow">Curaduría Exclusiva · Edición Consolidada</span>
+            <h1 class="hero-title">Alta Perfumería &amp; <em>Cosmética de Lujo</em> en un solo lugar</h1>
+            <p class="hero-desc">
+              Explora nuestra selección curada de fragancias nicho, tratamientos celulares de ultra-lujo y maquillaje profesional de 11 casas internacionales, con fichas técnicas completas, pirámides olfativas y precios referenciales de mercado en USD.
+            </p>
+            <div class="hero-cta-row">
+              <button type="button" class="btn-gold" data-jump-area="perfumeria">Explorar Perfumería →</button>
+              <button type="button" class="btn-outline-light" data-jump-area="cosmeticos">Ver Cosméticos</button>
+              <button type="button" class="btn-outline-light" data-jump-area="marcas">Directorio de Marcas</button>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <strong id="stat-total">80</strong>
+                <span>Productos Curados</span>
+              </div>
+              <div class="stat-item">
+                <strong id="stat-perfumes">28</strong>
+                <span>Fragancias Finas</span>
+              </div>
+              <div class="stat-item">
+                <strong id="stat-cosmetics">52</strong>
+                <span>Cosmética &amp; Maquillaje</span>
+              </div>
+              <div class="stat-item">
+                <strong id="stat-brands">11</strong>
+                <span>Casas de Lujo</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-mosaic">
+            <div class="mosaic-tile" data-jump-area="perfumeria">
+              <img src="img/tf_private_rose_tubereuse_soleil.jpg" alt="Tom Ford Private Blend">
+              <span class="mosaic-caption">Perfumería Nicho</span>
+            </div>
+            <div class="mosaic-tile" data-jump-cosmetic="tratamiento">
+              <img src="img/lamer_serums_emulsion.jpg" alt="La Mer Ciencia Marina">
+              <span class="mosaic-caption">Ultra-Lujo Facial</span>
+            </div>
+            <div class="mosaic-tile" data-jump-cosmetic="maquillaje">
+              <img src="img/bb_highlighter_cases.jpg" alt="Bobbi Brown Iluminadores">
+              <span class="mosaic-caption">Maquillaje Pro</span>
+            </div>
+            <div class="mosaic-tile" data-jump-area="marcas">
+              <img src="img/el_renutriv_black.jpg" alt="Cofres de Colección">
+              <span class="mosaic-caption">Cofres &amp; Marcas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Portales por Área -->
+      <div class="container section-block">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Navegación por Áreas</p>
+            <h2 class="section-title">Elige la experiencia que deseas explorar</h2>
+          </div>
+        </div>
+
+        <div class="areas-grid">
+          <article class="area-portal-card" data-jump-area="perfumeria">
+            <img src="img/tf_oud_wood.jpg" alt="Área de Perfumería">
+            <div class="area-portal-overlay"></div>
+            <div class="area-portal-content">
+              <span class="area-portal-tag">28 Fragancias · 6 Maisons</span>
+              <h3>Perfumería</h3>
+              <p>Tom Ford Private Blend, Frédéric Malle, Jo Malone London, AERIN, Estée Lauder y HUGO BOSS con pirámide olfativa y ocasión ideal.</p>
+              <span class="area-portal-link">Ingresar al área →</span>
+            </div>
+          </article>
+
+          <article class="area-portal-card" data-jump-area="cosmeticos">
+            <img src="img/darphin_stimulskin_open.jpg" alt="Área de Cosméticos">
+            <div class="area-portal-overlay"></div>
+            <div class="area-portal-content">
+              <span class="area-portal-tag">52 Productos · Tratamiento &amp; Maquillaje</span>
+              <h3>Cosméticos</h3>
+              <p>Cofres de lujo, elixires La Mer, sérums antiedad, bases Double Wear, paletas Tom Ford, labiales M·A·C, Bobbi Brown y Clinique.</p>
+              <span class="area-portal-link">Ingresar al área →</span>
+            </div>
+          </article>
+
+          <article class="area-portal-card" data-jump-area="marcas">
+            <img src="img/mac_holiday_skinfinish.jpg" alt="Área de Marcas">
+            <div class="area-portal-overlay"></div>
+            <div class="area-portal-content">
+              <span class="area-portal-tag">11 Casas Internacionales</span>
+              <h3>Marcas</h3>
+              <p>Descubre la historia, especialidad y portafolio completo de cada firma internacional presente en el Catálogo Essensi.</p>
+              <span class="area-portal-link">Ver todas las marcas →</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Selección Destacada -->
+      <div class="container section-block">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Selección del Curador</p>
+            <h2 class="section-title">Iconos y Ediciones Destacadas</h2>
+            <p class="section-subtitle">Piezas insignia en perfumería nicho, cofres antiedad de colección y maquillaje de alto impacto.</p>
+          </div>
+          <button type="button" class="btn-card-detail" data-jump-area="precios">Ver tabla completa de precios →</button>
+        </div>
+        <div class="products-grid" id="featured-grid"></div>
+      </div>
+
+      <!-- Guía de Compra -->
+      <div class="container section-block">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Información para tu Compra</p>
+            <h2 class="section-title">Cómo utilizar este catálogo</h2>
+          </div>
+        </div>
+        <div class="guide-grid">
+          <div class="guide-card">
+            <div class="guide-icon">01</div>
+            <h4>Precios Referenciales (USD)</h4>
+            <p>Todos los valores corresponden a precios sugeridos de venta al público (PVP) en boutiques oficiales internacionales. Pueden variar según importación, impuestos locales o ediciones limitadas.</p>
+          </div>
+          <div class="guide-card">
+            <div class="guide-icon">02</div>
+            <h4>Fichas Técnicas Completas</h4>
+            <p>Haz clic en cualquier producto para consultar su pirámide olfativa (salida, corazón y fondo), activos estrella, tipo de piel, tonos disponibles y presentaciones alternativas.</p>
+          </div>
+          <div class="guide-card">
+            <div class="guide-icon">03</div>
+            <h4>Arma tu Lista de Cotización</h4>
+            <p>Usa el botón <strong>+ Seleccionar</strong> en tus favoritos para calcular un estimado en USD y copiar el resumen listo para solicitar asesoría o confirmar disponibilidad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         VISTA CATÁLOGO (PERFUMERÍA / COSMÉTICOS / MARCA FILTRADA / BÚSQUEDA)
+         ====================================================== -->
+    <section id="view-catalog" class="container section-block hidden">
+      <!-- Banner de Marca (solo visible cuando se filtra desde el directorio de Marcas) -->
+      <div id="active-brand-banner" class="brand-banner hidden">
+        <div>
+          <p class="section-kicker" style="color:#e4c58e;" id="brand-banner-origin"></p>
+          <h2 id="brand-banner-name"></h2>
+          <p id="brand-banner-desc"></p>
+        </div>
+        <button type="button" id="back-to-brands-btn" class="btn-outline-light">← Volver a todas las marcas</button>
+      </div>
+
+      <div class="section-header" id="catalog-header">
+        <div>
+          <p class="section-kicker" id="catalog-kicker">Área</p>
+          <h2 class="section-title" id="catalog-title">Catálogo</h2>
+          <p class="section-subtitle" id="catalog-subtitle"></p>
+        </div>
+      </div>
+
+      <!-- Barra de Filtros Inteligentes -->
+      <div class="catalog-controls">
+        <div class="controls-top">
+          <div class="chips-row" id="category-chips"></div>
+        </div>
+        <div class="controls-meta">
+          <select id="filter-brand" class="control-select" aria-label="Filtrar por marca">
+            <option value="all">Todas las marcas</option>
+          </select>
+
+          <select id="filter-secondary" class="control-select hidden" aria-label="Filtro adicional"></select>
+
+          <select id="filter-price" class="control-select" aria-label="Filtrar por rango de precio">
+            <option value="all">Todos los precios (USD)</option>
+            <option value="0-50">Hasta $50 USD</option>
+            <option value="50-120">$50 – $120 USD</option>
+            <option value="120-250">$120 – $250 USD</option>
+            <option value="250-500">$250 – $500 USD</option>
+            <option value="500-9999">Más de $500 USD (Ultra-Lujo)</option>
+          </select>
+
+          <select id="sort-select" class="control-select" aria-label="Ordenar productos">
+            <option value="featured">Ordenar: Destacados</option>
+            <option value="price-asc">Precio: Menor a Mayor</option>
+            <option value="price-desc">Precio: Mayor a Menor</option>
+            <option value="brand-asc">Marca: A – Z</option>
+            <option value="name-asc">Nombre: A – Z</option>
+          </select>
+
+          <button type="button" id="reset-filters-btn" class="btn-reset-filters hidden">Limpiar filtros</button>
+
+          <div class="results-counter">
+            Mostrando <strong id="results-count">0</strong> productos
+          </div>
+        </div>
+      </div>
+
+      <!-- Grilla de Productos -->
+      <div class="products-grid" id="catalog-grid"></div>
+      <div class="empty-state hidden" id="catalog-empty">
+        <h3>No encontramos productos con esos filtros</h3>
+        <p>Prueba ampliando el rango de precio o limpiando la búsqueda actual.</p>
+        <button type="button" class="btn-gold" id="empty-reset-btn">Restablecer filtros</button>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         VISTA DIRECTORIO DE MARCAS
+         ====================================================== -->
+    <section id="view-marcas" class="container section-block hidden">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">11 Casas Internacionales</p>
+          <h2 class="section-title">Directorio de Marcas</h2>
+          <p class="section-subtitle">Selecciona cualquier maison para explorar su colección completa, historia y precios referenciales en el Catálogo Essensi.</p>
+        </div>
+        <div class="chips-row" id="brand-area-filter">
+          <button class="filter-chip active" data-brand-area="all">Todas (11)</button>
+          <button class="filter-chip" data-brand-area="perfumeria">Con Perfumería</button>
+          <button class="filter-chip" data-brand-area="cosmeticos">Con Cosméticos</button>
+        </div>
+      </div>
+
+      <div class="brands-grid" id="brands-grid"></div>
+    </section>
+
+    <!-- ======================================================
+         VISTA TABLA MAESTRA DE PRECIOS REFERENCIALES
+         ====================================================== -->
+    <section id="view-precios" class="container section-block hidden">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Referencia Rápida de Mercado</p>
+          <h2 class="section-title">Tabla Maestra de Precios Referenciales (USD)</h2>
+          <p class="section-subtitle">Comparador consolidado de todos los productos de perfumería, tratamiento facial y maquillaje.</p>
+        </div>
+        <button type="button" class="btn-card-detail" onclick="window.print()">Imprimir / Guardar PDF</button>
+      </div>
+
+      <div class="price-note-banner">
+        <span><strong>Nota sobre precios referenciales:</strong> Los valores en dólares estadounidenses (USD) corresponden a precios sugeridos de venta al público (PVP) en boutiques oficiales y distribuidores autorizados internacionales. Pueden variar según impuestos locales, importación y disponibilidad en ediciones limitadas.</span>
+      </div>
+
+      <div class="catalog-controls">
+        <div class="controls-top">
+          <div class="chips-row" id="table-area-chips">
+            <button class="filter-chip active" data-table-area="all">Todos</button>
+            <button class="filter-chip" data-table-area="perfumeria">Perfumería</button>
+            <button class="filter-chip" data-table-area="tratamiento">Tratamiento Facial</button>
+            <button class="filter-chip" data-table-area="maquillaje">Maquillaje</button>
+          </div>
+          <select id="table-brand-filter" class="control-select" aria-label="Filtrar tabla por marca">
+            <option value="all">Todas las marcas</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-scroll">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th>Producto</th>
+                <th>Marca</th>
+                <th>Área / Categoría</th>
+                <th>Presentación</th>
+                <th>Precio Ref. (USD)</th>
+                <th>Acción</th>
+              </tr>
+            </thead>
+            <tbody id="price-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="img/logo_essensi.png" alt="ESSENSI">
+          <p>Catálogo profesional de Alta Perfumería, Tratamiento Dermatológico y Maquillaje de Lujo. Información técnica y precios referenciales internacionales consolidados para una experiencia de compra clara y confiable.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Áreas del Catálogo</h5>
+          <ul>
+            <li><button type="button" data-jump-area="inicio">Inicio &amp; Destacados</button></li>
+            <li><button type="button" data-jump-area="perfumeria">Perfumería Nicho &amp; Clásica</button></li>
+            <li><button type="button" data-jump-cosmetic="tratamiento">Tratamiento &amp; Alta Cosmética</button></li>
+            <li><button type="button" data-jump-cosmetic="maquillaje">Maquillaje Profesional</button></li>
+            <li><button type="button" data-jump-area="marcas">Directorio de Marcas</button></li>
+            <li><button type="button" data-jump-area="precios">Tabla Maestra de Precios</button></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Conservación &amp; Asesoría</h5>
+          <ul>
+            <li><span style="font-size:0.84rem;color:#aba397;">Conserva tus fragancias en un lugar fresco, seco y alejado de la luz solar directa para preservar las notas de salida y su fijación.</span></li>
+            <li><span style="font-size:0.84rem;color:#aba397;">Los cofres y colecciones Holiday corresponden a ediciones limitadas sujetas a disponibilidad de inventario.</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© Catálogo Essensi · Alta Perfumería &amp; Belleza de Lujo</span>
+        <span>Precios referenciales de mercado en USD · Uso informativo y comercial</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL DE FICHA TÉCNICA DE PRODUCTO -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Cerrar ficha">×</button>
+
+      <div class="modal-gallery">
+        <div class="modal-main-img-wrap">
+          <img id="modal-main-img" src="" alt="">
+        </div>
+        <p id="modal-img-note" class="modal-img-note hidden"></p>
+        <div id="modal-thumbs" class="modal-thumbs hidden"></div>
+      </div>
+
+      <div class="modal-info">
+        <div class="modal-brand" id="modal-brand"></div>
+        <h2 class="modal-title" id="modal-product-title"></h2>
+        <p class="card-presentation" id="modal-presentation"></p>
+
+        <div class="modal-price-row">
+          <span class="modal-price" id="modal-price"></span>
+          <span class="modal-price-hint">USD · Precio referencial de mercado</span>
+        </div>
+
+        <div id="modal-variants" class="variant-selector hidden">
+          <span class="variant-label">Selecciona presentación:</span>
+          <div class="variant-pills" id="modal-variant-pills"></div>
+        </div>
+
+        <p class="modal-desc" id="modal-desc"></p>
+
+        <div class="specs-box">
+          <h4 id="modal-specs-heading">Ficha Técnica</h4>
+          <div id="modal-specs-rows"></div>
+        </div>
+
+        <div class="modal-cta-row">
+          <button type="button" class="btn-primary-lg" id="modal-add-btn">+ Agregar a Mi Selección</button>
+          <button type="button" class="btn-card-detail" id="modal-brand-btn">Ver más de esta marca</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- DRAWER: MI SELECCIÓN / COTIZADOR -->
+  <div class="drawer-backdrop" id="bag-drawer" role="dialog" aria-modal="true" aria-label="Mi selección de compra">
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h3>Mi Selección de Compra</h3>
+        <button type="button" class="modal-close" style="position:static;" id="close-bag-btn" aria-label="Cerrar selección">×</button>
+      </div>
+
+      <div class="drawer-body" id="bag-items-container"></div>
+
+      <div class="drawer-footer">
+        <div class="subtotal-row">
+          <span>Estimado referencial:</span>
+          <strong id="bag-subtotal">$0 USD</strong>
+        </div>
+        <p class="drawer-disclaimer">Cálculo referencial basado en PVP internacional (USD). Puedes copiar tu lista para consultar disponibilidad o confirmar pedido.</p>
+        <div class="drawer-actions">
+          <button type="button" class="btn-copy-order" id="copy-order-btn">Copiar Resumen de Pedido</button>
+          <button type="button" class="btn-clear-bag" id="clear-bag-btn">Vaciar selección</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="catalog-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
